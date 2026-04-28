@@ -1,0 +1,37 @@
+<p>home works!</p>
+<div class="tabs">
+
+    <div class="tab" [class.active]="activetab ==='user'" (click)="ontabClick('user')">user
+
+    </div>
+        <div class="tab" [class.active]="activetab==='role'"(click)="ontabClick('role')">role
+        
+    </div>
+        <div class="tab" [class.active]="activetab==='loc'" (click)="ontabClick('loc')">location
+        
+    </div>
+
+</div>
+
+<div *ngIf="activetab==='user'">
+<h1>user</h1>
+</div>
+<div *ngIf="activetab==='role'">
+<h1>role</h1>
+</div>
+<div *ngIf="activetab==='loc'">
+<h1>loc</h1>
+</div>
+
+
+
+<input type="text" placeholder="enter something" (input)="enterName($event.target.value)">
+
+<h1>Enter:{{name}}</h1>
+
+
+<input type="text"
+       placeholder="Enter name"
+       [(ngModel)]="name1">
+
+<p>You typed: {{ name1 }}</p>

@@ -1,0 +1,12 @@
+<h2>User Page (Parent)</h2>
+
+<app-user-filter (filterChange)="onFilter($event)"></app-user-filter>
+
+<button (click)="openCreate()">Create User</button>
+
+<app-user-table [users]="users"></app-user-table>
+
+<app-user-create
+  *ngIf="showCreate"
+  (created)="onUserCreated()">
+</app-user-create>
